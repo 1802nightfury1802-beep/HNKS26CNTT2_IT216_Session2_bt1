@@ -51,6 +51,6 @@
   2. **Tên nghệ sĩ:** `#B3B3B3` trên nền `#121212` $\rightarrow$ **9.0 : 1** (Đạt)
   3. **Nút Phát nhạc (Play):** `#000000` trên nền xanh lá `#1DB954` $\rightarrow$ **8.6 : 1** (Đạt)
 
-### Mình đã áp dụng ở đâu:
-* Mình áp dụng cho màn hình **Trình phát nhạc (Now Playing)** của ứng dụng **Spotify**, nơi người dùng vừa quan sát ảnh bìa vừa thao tác nhanh nút Play/Pause.
+### Áp dụng:
+* Cho màn hình **Trình phát nhạc (Now Playing)** của ứng dụng **Spotify**, nơi người dùng vừa quan sát ảnh bìa vừa thao tác nhanh nút Play/Pause.
 * Ở chế độ sáng ngoài trời, mình đẩy màu xanh nút Play sang sắc độ đậm hơn (`#15803D`) để chữ trắng đạt chuẩn **5.1:1**, còn chế độ tối ban đêm giữ màu xanh đặc trưng (`#1DB954`) kết hợp chữ đen (`#000000`) giúp dịu mắt và đạt độ tương phản **8.6:1**.
